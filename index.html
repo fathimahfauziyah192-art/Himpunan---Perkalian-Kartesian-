@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perkalian Kartesian - Matematika Diskrit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Perkalian Kartesian</h1>
+        <p>Matematika Diskrit - Bab Himpunan</p>
+    </header>
+
+    <section class="card">
+        <h2>Pengertian</h2>
+
+        <p>
+            Perkalian Kartesian dari dua himpunan A dan B adalah himpunan
+            semua pasangan berurutan (a,b), dengan a anggota A dan b anggota B.
+        </p>
+
+        <div class="rumus">
+            A × B = {(a,b) | a ∈ A dan b ∈ B}
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Teori Singkat</h2>
+
+        <p>
+            Dalam teori himpunan, perkalian kartesian digunakan untuk
+            membentuk pasangan berurutan dari dua himpunan.
+        </p>
+
+        <p>
+            Banyak anggota hasil perkalian kartesian dapat dihitung menggunakan:
+        </p>
+
+        <div class="rumus">
+            |A × B| = |A| × |B|
+        </div>
+
+        <p>
+            Artinya jumlah anggota himpunan hasil sama dengan hasil kali
+            banyak anggota kedua himpunan.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Contoh Soal</h2>
+
+        <p>
+            Diketahui:
+        </p>
+
+        <p>
+            A = {1,2}
+        </p>
+
+        <p>
+            B = {a,b}
+        </p>
+
+        <p>
+            Tentukan A × B.
+        </p>
+
+        <details>
+            <summary>Lihat Pembahasan</summary>
+
+            <p>
+                A × B = {(1,a),(1,b),(2,a),(2,b)}
+            </p>
+        </details>
+    </section>
+
+    <section class="card">
+        <h2>Program Input-Output</h2>
+
+        <label>Masukkan Himpunan A</label>
+        <input
+            type="text"
+            id="setA"
+            placeholder="Contoh: 1,2,3">
+
+        <label>Masukkan Himpunan B</label>
+        <input
+            type="text"
+            id="setB"
+            placeholder="Contoh: a,b,c">
+
+        <button onclick="hitungKartesian()">
+            Hitung Perkalian Kartesian
+        </button>
+
+        <div class="hasil">
+            <p id="jumlah"></p>
+
+            <div id="output">
+                Hasil akan muncul di sini...
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Latihan Soal</h2>
+
+        <div class="latihan">
+
+            <h3>Soal 1</h3>
+            <p>
+                Tentukan A × B jika
+                A = {1,2} dan B = {x,y,z}.
+            </p>
+
+            <details>
+                <summary>Jawaban</summary>
+                <p>
+                    {(1,x),(1,y),(1,z),(2,x),(2,y),(2,z)}
+                </p>
+            </details>
+
+            <hr>
+
+            <h3>Soal 2</h3>
+            <p>
+                Jika |A| = 4 dan |B| = 3,
+                berapa banyak anggota A × B?
+            </p>
+
+            <details>
+                <summary>Jawaban</summary>
+                <p>
+                    12 anggota.
+                </p>
+            </details>
+
+            <hr>
+
+            <h3>Soal 3</h3>
+            <p>
+                Tentukan B × A jika
+                A = {1,2} dan B = {a,b}.
+            </p>
+
+            <details>
+                <summary>Jawaban</summary>
+                <p>
+                    {(a,1),(a,2),(b,1),(b,2)}
+                </p>
+            </details>
+
+            <hr>
+
+            <h3>Soal 4</h3>
+            <p>
+                Apakah A × B selalu sama dengan B × A?
+            </p>
+
+            <details>
+                <summary>Jawaban</summary>
+                <p>
+                    Tidak. Karena urutan pasangan berpengaruh.
+                </p>
+            </details>
+
+            <hr>
+
+            <h3>Soal 5</h3>
+            <p>
+                Jika A = {p,q,r}
+                dan B = {1,2},
+                berapa banyak anggota A × B?
+            </p>
+
+            <details>
+                <summary>Jawaban</summary>
+                <p>
+                    6 anggota.
+                </p>
+            </details>
+
+        </div>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
